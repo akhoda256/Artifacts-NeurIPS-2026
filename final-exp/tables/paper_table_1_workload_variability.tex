@@ -1,0 +1,12 @@
+\begin{tabular}{lllllllll}
+\toprule
+benchmark_group & job_type & variability_source & job_type_rho & within_fixed_request_rho_max & configuration_level_rho_mean & configuration_level_rho_max & job_type_bcet_ms & job_type_wcet_ms \\
+\midrule
+ml_service & early_exit_transformer & exit_layer & 44.299 & 13.222 & 1.171 & 1.443 & 1.056 & 46.776 \\
+ml_service & llm_generation & output_tokens & 46.743 & 45.972 & 1.324 & 3.165 & 4.592 & 214.649 \\
+ml_service & moe_mlp & active_experts & 16.817 & 13.781 & 1.480 & 1.764 & 0.387 & 6.514 \\
+autonomous_perception & multi_object_tracking & tracks_and_detections & 14.286 & 2.921 & 1.155 & 1.285 & 3.681 & 52.593 \\
+autonomous_perception & object_detection_nms & candidate_boxes & 23.408 & 22.899 & 1.276 & 1.991 & 3.010 & 70.458 \\
+autonomous_perception & semantic_segmentation & active_regions & 7.795 & 1.613 & 1.232 & 1.338 & 110.337 & 860.083 \\
+\bottomrule
+\end{tabular}

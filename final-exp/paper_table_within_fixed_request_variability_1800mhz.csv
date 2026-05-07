@@ -1,0 +1,7 @@
+benchmark_group,job_type,variability_source,bound_granularity,fixed_feature,fixed_feature_value,varied_feature,bcet_sec,wcet_sec,rho,safety_factor
+ml_service,early_exit_transformer,exit_layer,within_fixed_request_max,sequence_length,256,exit_layer,0.00353777,0.04677593360000001,13.221869595818838,1.1
+ml_service,llm_generation,output_tokens,within_fixed_request_max,input_tokens,32,output_tokens,0.004592089,0.21110931820000003,45.972392564691155,1.1
+ml_service,moe_mlp,active_experts,within_fixed_request_max,input_dim,256,active_experts,0.000399967,0.005511968,13.781056937197318,1.1
+autonomous_perception,multi_object_tracking,tracks_and_detections,within_fixed_request_max,num_tracks,64,num_detections,0.00368139,0.0107530412,2.920918783394316,1.1
+autonomous_perception,object_detection_nms,candidate_boxes,within_fixed_request_max,image_size,224,num_boxes,0.003010001,0.06892678760000001,22.899257375662007,1.1
+autonomous_perception,semantic_segmentation,active_regions,within_fixed_request_max,image_size,288,active_regions,0.349730378,0.5640483805000001,1.6128092267123562,1.1

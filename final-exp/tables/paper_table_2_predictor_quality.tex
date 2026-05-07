@@ -1,0 +1,14 @@
+\begin{tabular}{llrlllll}
+\toprule
+predictor & predictor_type & visible_only & mean_eta & median_eta & p90_eta & p99_eta & max_eta \\
+\midrule
+perfect & oracle & False & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\
+regression_linear_visible & statistical & True & 2.406 & 1.511 & 5.199 & 11.277 & 13.889 \\
+regression_log_visible & statistical & True & 2.105 & 1.486 & 3.710 & 6.570 & 6.733 \\
+random_forest_visible & ml & True & 2.403 & 1.503 & 5.191 & 11.252 & 14.019 \\
+gb_quantile_visible & ml & True & 2.207 & 1.339 & 4.282 & 11.458 & 12.421 \\
+bounded_eta_1_5 & controlled & False & 1.165 & 1.130 & 1.375 & 1.500 & 1.500 \\
+bounded_eta_2 & controlled & False & 1.298 & 1.219 & 1.696 & 2.000 & 2.000 \\
+bounded_eta_4 & controlled & False & 1.670 & 1.438 & 2.611 & 4.000 & 4.000 \\
+\bottomrule
+\end{tabular}

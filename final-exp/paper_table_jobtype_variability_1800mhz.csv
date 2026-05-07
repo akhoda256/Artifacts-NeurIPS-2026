@@ -1,0 +1,7 @@
+benchmark_group,job_type,variability_source,bound_granularity,bcet_sec,wcet_sec,rho,safety_factor
+ml_service,early_exit_transformer,exit_layer,job_type,0.00105592,0.04677593360000001,44.298747632396406,1.1
+ml_service,llm_generation,output_tokens,job_type,0.004592089,0.21464854400000002,46.74311495269365,1.1
+ml_service,moe_mlp,active_experts,job_type,0.000387336,0.0065139327,16.817266404362105,1.1
+autonomous_perception,multi_object_tracking,tracks_and_detections,job_type,0.00368139,0.052592848000000005,14.286138659582386,1.1
+autonomous_perception,object_detection_nms,candidate_boxes,job_type,0.003010001,0.07045840450000002,23.408100030531557,1.1
+autonomous_perception,semantic_segmentation,active_regions,job_type,0.110337462,0.8600829193000001,7.79502177873187,1.1
